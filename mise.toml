@@ -3,7 +3,7 @@
 [settings]
 
 [tools]
-"pipx:ansible" = "15.0.0"
+"pipx:ansible" = "15.1.0"
 "pipx:ansible-core" = "2.22.1"
 "pipx:ansible-lint" = "26.11.1"
 
