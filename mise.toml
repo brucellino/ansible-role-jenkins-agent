@@ -7,5 +7,5 @@
 "pipx:ansible-core" = "2.22.1"
 "pipx:ansible-lint" = "26.11.1"
 
-prek = "0.6.0"
+prek = "0.6.1"
 ruff = "0.17.6"
